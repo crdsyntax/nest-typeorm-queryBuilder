@@ -1,0 +1,23 @@
+{
+  "name": "nest-typeorm-querybuilder",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "generate:qb": "node scripts/generate-query-builder.js"
+  },
+  "keywords": [
+    "backend",
+    "node",
+    "typeorm",
+    "mariadb",
+    "mysql",
+    "nest"
+  ],
+  "author": "crdsyntax",
+  "private": false,
+  "license": "ISC",
+  "description": "",
+  "bin": {
+    "module": "bin/generate-query.js"
+  }
+}
